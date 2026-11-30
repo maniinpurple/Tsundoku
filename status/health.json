@@ -56,11 +56,15 @@
       {
         "t": 1795984672777,
         "ok": true
+      },
+      {
+        "t": 1796027595364,
+        "ok": true
       }
     ],
     "message": "28 episodes, 6 servers",
     "ok": true,
-    "checkedAt": "2026-11-29T20:37:52.777Z"
+    "checkedAt": "2026-11-30T08:33:15.364Z"
   },
   "zoko": {
     "history": [
@@ -119,10 +123,14 @@
       {
         "t": 1795984672777,
         "ok": true
+      },
+      {
+        "t": 1796027595364,
+        "ok": true
       }
     ],
     "message": "stream ok, 1 subtitles",
     "ok": true,
-    "checkedAt": "2026-11-29T20:37:52.777Z"
+    "checkedAt": "2026-11-30T08:33:15.364Z"
   }
 }
