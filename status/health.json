@@ -2,10 +2,6 @@
   "hianime": {
     "history": [
       {
-        "t": 1796091618402,
-        "ok": true
-      },
-      {
         "t": 1796179642812,
         "ok": true
       },
@@ -43,19 +39,19 @@
       },
       {
         "t": 1796695804094,
+        "ok": true
+      },
+      {
+        "t": 1796755113076,
         "ok": true
       }
     ],
     "message": "28 episodes, 6 servers",
     "ok": true,
-    "checkedAt": "2026-12-08T02:10:04.094Z"
+    "checkedAt": "2026-12-08T18:38:33.076Z"
   },
   "zoko": {
     "history": [
-      {
-        "t": 1796091618402,
-        "ok": true
-      },
       {
         "t": 1796179642812,
         "ok": true
@@ -95,10 +91,14 @@
       {
         "t": 1796695804094,
         "ok": true
+      },
+      {
+        "t": 1796755113076,
+        "ok": true
       }
     ],
     "message": "stream ok, 1 subtitles",
     "ok": true,
-    "checkedAt": "2026-12-08T02:10:04.094Z"
+    "checkedAt": "2026-12-08T18:38:33.076Z"
   }
 }
