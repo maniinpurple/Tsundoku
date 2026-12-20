@@ -64,11 +64,15 @@
       {
         "t": 1797769649474,
         "ok": true
+      },
+      {
+        "t": 1797802919460,
+        "ok": true
       }
     ],
     "message": "28 episodes, 6 servers",
     "ok": true,
-    "checkedAt": "2026-12-20T12:27:29.474Z"
+    "checkedAt": "2026-12-20T21:41:59.460Z"
   },
   "zoko": {
     "history": [
@@ -135,10 +139,14 @@
       {
         "t": 1797769649474,
         "ok": false
+      },
+      {
+        "t": 1797802919460,
+        "ok": false
       }
     ],
     "message": "hls.dramahot.top answered 403",
     "ok": false,
-    "checkedAt": "2026-12-20T12:27:29.474Z"
+    "checkedAt": "2026-12-20T21:41:59.460Z"
   }
 }
