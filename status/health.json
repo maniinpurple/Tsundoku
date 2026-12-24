@@ -2,10 +2,6 @@
   "hianime": {
     "history": [
       {
-        "t": 1797545405269,
-        "ok": true
-      },
-      {
         "t": 1797571796801,
         "ok": true
       },
@@ -79,19 +75,19 @@
       },
       {
         "t": 1798121054275,
+        "ok": true
+      },
+      {
+        "t": 1798153217027,
         "ok": true
       }
     ],
     "message": "28 episodes, 6 servers",
     "ok": true,
-    "checkedAt": "2026-12-24T14:04:14.275Z"
+    "checkedAt": "2026-12-24T23:00:17.027Z"
   },
   "zoko": {
     "history": [
-      {
-        "t": 1797545405269,
-        "ok": false
-      },
       {
         "t": 1797571796801,
         "ok": false
@@ -167,10 +163,14 @@
       {
         "t": 1798121054275,
         "ok": false
+      },
+      {
+        "t": 1798153217027,
+        "ok": false
       }
     ],
     "message": "hls.dramahot.top answered 403",
     "ok": false,
-    "checkedAt": "2026-12-24T14:04:14.275Z"
+    "checkedAt": "2026-12-24T23:00:17.027Z"
   }
 }
